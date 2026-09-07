@@ -1,3 +1,3 @@
-#/bin/bash
+#!/bin/bash
 
-mdbook build && mdbook serve
+mdbook build

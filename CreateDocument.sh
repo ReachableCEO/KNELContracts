@@ -7,7 +7,6 @@ set -euo pipefail
 echo "Sourcing contract template variables..."
 source ./KNEL-Contract-Template-Variables.env
 
-
 echo "Rendering templates..."
 bash RenderTemplates.sh
 
@@ -16,3 +15,6 @@ bash RenderCSVToMarkdown.sh
 
 echo "Putting it all together..."
 bash RenderBook.sh
+
+echo "Rendering Grav site..."
+bash RenderSite.sh

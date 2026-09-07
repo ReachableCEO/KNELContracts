@@ -1,8 +1,9 @@
 # Introduction
 
 - [Introduction](./introduction.md)
+- [Definitions](./legal-definitions.md)
 
-# Services Offered by Known Element Enterprises
+# Services Offered by Known Element Enterprises LLC
 
 - [Cloudron All TSYS Group](./services-cloudron-all.md)
 - [Cloudron LOB Bespoke](./services-cloudron-lob.md)
@@ -16,9 +17,10 @@
 
 # Standard legal terms and conditions
 
-# Contract Parties/Terms/Signature
+- [Dispute Resolution, Governing Law, and Waivers](./legal-dispute-resolution.md)
+- [General Terms and Conditions](./legal-general-terms.md)
+
+# Contract Parties/Execution
 
 - [Contract Parties](./parties.md)
-- [Contract Length](./terms-length.md)
-- [Payment](./terms-payment.md)
-- [SLA/SLO](./terms-slaslo.md)
+- [Execution / Signatures](./signatures.md)
