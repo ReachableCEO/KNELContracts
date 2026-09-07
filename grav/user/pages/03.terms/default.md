@@ -1,6 +1,7 @@
 ---
 title: 'Terms and Conditions'
 visible: true
+menu: Terms
 ---
 ## Definitions
 

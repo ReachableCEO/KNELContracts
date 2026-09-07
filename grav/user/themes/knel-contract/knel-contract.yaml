@@ -1,0 +1,17 @@
+enabled: true
+
+# Any quark2 template not overridden here falls through to quark2
+streams:
+  schemes:
+    theme:
+      type: ReadOnlyStream
+      prefixes:
+        '':
+          - user/themes/knel-contract
+          - user/themes/quark2
+
+# E-sign wiring (forks: point these at your own gateway/template)
+esign:
+  api_url: 'https://apigw.knownelement.com/contract-sign/api/submissions'
+  sign_url: 'https://esign.knownelement.com'
+  template_id: '2'

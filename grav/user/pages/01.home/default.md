@@ -1,6 +1,7 @@
 ---
-title: 'Known Element Enterprises LLC — Services Contract'
+title: 'KEE Services Contract'
 visible: true
+menu: Home
 ---
 ## Introduction
 
@@ -45,3 +46,4 @@ Known Element Enterprises LLC
 ### Party 2
 
 TSYS Group Component
+Explore the [services offered](/services), the [terms and conditions](/terms), and [sign electronically](/sign).

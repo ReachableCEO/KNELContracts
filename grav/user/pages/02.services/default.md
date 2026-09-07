@@ -1,6 +1,7 @@
 ---
-title: 'Services Offered'
+title: 'Services'
 visible: true
+menu: Services
 ---
 
 # General Services Offered

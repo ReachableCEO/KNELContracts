@@ -1,0 +1,10 @@
+slug: knel-contract
+name: 'KNEL Contract'
+type: theme
+version: 0.1.0
+description: 'KNEL services contract site. Inherits Quark2; adds the DocuSeal e-sign page template.'
+icon: file-text
+author:
+  name: Known Element Enterprises LLC
+keywords: contract
+license: AGPL-3.0
