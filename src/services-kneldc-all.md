@@ -2,7 +2,7 @@
  
 |Function|Vendor|Instance|
 |---|---|---|
-|Soverign Hosting|[Umbrel](https://umbrel.com/)|N/A(KNEL DC VPN no external access) |
+|Sovereign Hosting|[Umbrel](https://umbrel.com/)|N/A(KNEL DC VPN no external access) |
 |Bitcoin Node|details coming soon|N/A(KNEL DC VPN no external access)|
 |Ethereum Node|details coming soon|N/A (KNEL DC VPN no external access)|
 |Bitcoin Payment Processing|details coming soon|N/A (KNEL DC VPN no external access)|
