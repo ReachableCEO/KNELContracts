@@ -36,7 +36,6 @@ This contract documents the:
 
 offered to all TSYS Group components.
 
-
 ## Parties To The Contract
 
 ### Party 1

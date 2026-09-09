@@ -7,8 +7,9 @@ menu: Services
 # General Services Offered
 
 - backups (of KNEL microservices and wordpress/grav site and bizapp application code/data (stored in KNEL microservice systems)
+
 # Services hosted in KNEL Cloudron, offered to all TSYS Group components
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |Business Intelligence|[Apache Superset](https://superset.apache.org/)|[KNEL BI](https://bi.knownelement.com)|
@@ -58,7 +59,7 @@ menu: Services
 |Webmail/Inbound/outbound E-mai (with 1gb quota aggregate across all mailboxes) (for non customer/corporate/non-automated use only)|[Roundcube](https://roundcube.net/)|[KNEL Webmail](https://webmail.knownelement.com/)|
 
 # Services hosted in KNEL Cloudron, offered to certain TSYS Group components under bespoke arrangement
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |Podcast Management - LOB bespoke arrangement|[Castopod](https://castopod.org/)|[Peernet Castopod](https://podcasts.thepeernet.com/)|
@@ -70,31 +71,31 @@ menu: Services
 |CRM - LOB bespoke arrangement| [CiviCRM](https://civicrm.org/)|[FNF CRM](https://crm.thefnf.net/)|
 
 # Services hosted in KNEL Coolify Techops Instance, offered to all TSYS Group components
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |LLC Governance|TBD|TBD|
 
 # Services hosted in KNEL Coolify Techops Instance, offered to certain TSYS Group components under bespoke arrangement
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |coming soon|coming soon|coming soon|
 
 # Services hosted in KNEL Coolify R&D Instance, offered to all TSYS Group components
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |coming soon|coming soon|coming soon|
 
 # Services hosted in KNEL Coolify R&D Instance, offered to certain TSYS Group components under bespoke arrangement
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |LOB bizapp compute/storage|TBD|TBD|
 
 # Services hosted in KNEL Datacenter, offered to all TSYS Group components
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |Sovereign Hosting|[Umbrel](https://umbrel.com/)|N/A(KNEL DC VPN no external access) |
@@ -105,7 +106,7 @@ menu: Services
 |Certificate Authority|details coming soon|N/A (KNEL DC VPN no external access)|
 
 # Services hosted in KNEL Datacenter, offered to certain TSYS Group components under bespoke arrangement
- 
+
 |Function|Vendor|Instance|
 |---|---|---|
 |SLURM/BOINC Managed Electronic design automation/RF lab/environmental lab/network interop lab/General Storage Compute Network Capacity| Dell/Nvidia/Netapp/other| N/A|

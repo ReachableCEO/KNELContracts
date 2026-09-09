@@ -1,0 +1,8 @@
+# Contract content is Grav markdown with frontmatter and legal prose.
+MD013: false  # line length — legal sentences are long
+MD041: false  # first-line heading — Grav pages start with frontmatter
+MD033: false  # inline HTML — allowed for embeds
+MD036: false  # no-emphasis-as-heading — legal drafting style
+MD025: false  # services page is a concatenation of catalog sections, each with an H1
+MD024:
+  siblings_only: true  # repeated headings across sections are fine

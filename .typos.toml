@@ -1,0 +1,6 @@
+# Spell-check config (crate-ci/typos). Blocking in CI.
+# Add deliberate non-word strings here as needed, e.g.:
+# [default.extend-identifiers]
+[default.extend-words]
+KNEL = "KNEL"
+kneldc = "kneldc"
